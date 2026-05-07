@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>나의 첫 웹사이트</title>
+</head>
+<body>
+  <h1>안녕하세요!</h1>
+
+  <p>
+    저는 인공지능을 활용해 웹사이트를 만들어 보고 싶은 학생입니다.
+  </p>
+
+  <h2>내가 관심 있는 것</h2>
+  <ul>
+    <li>인공지능</li>
+    <li>웹사이트 개발</li>
+    <li>진로 탐색</li>
+  </ul>
+
+  <button>눌러 보기</button>
+</body>
+</html>
